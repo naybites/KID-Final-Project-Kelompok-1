@@ -1,0 +1,12 @@
+# Never commit private keys, passwords, or encrypted/sensitive outputs
+private_key*.pem
+*.enc
+*.pkg
+uas_kid/
+Integrated_Results_*.zip
+
+# Python / VS Code
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
