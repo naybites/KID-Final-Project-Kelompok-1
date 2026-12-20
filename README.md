@@ -19,6 +19,7 @@ A small system for sending confidential documents securely, plus tests against f
 The document package uses **sign first, then encrypt** (see Part E of the notebook for the reasoning).
 
 ## Repository contents
+- Final report in `docs/`: [PDF](docs/UAS_KID_Kelompok_1.pdf) and [editable Word document](docs/UAS_KID_Kelompok_1.docx).
 - `UAS_KID_Notebook_Kelompok1.ipynb` - the full implementation, tests, and results (outputs are kept in the notebook)
 - `public_key_Group_1.pem` - the group's Ed25519 **public** key, used by the verifier
 - `public_key_OpenPGP_Group_1.asc` - the group's OpenPGP **public** key, used to verify the signature on the report sent to the lecturer

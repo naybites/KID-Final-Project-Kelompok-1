@@ -1,6 +1,7 @@
 # Never commit private keys, passwords, or encrypted/sensitive outputs
 private_key*.pem
 *.enc
+*.gpg
 *.pkg
 uas_kid/
 Integrated_Results_*.zip
